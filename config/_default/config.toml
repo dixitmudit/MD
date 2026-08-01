@@ -21,7 +21,7 @@ copyright = ""
 ############################
 
 # Name of Academic theme folder in `themes/`.
-theme = "academic"
+# theme = "academic"
 
 # Get last modified date for content from Git?
 enableGitInfo = false
@@ -114,3 +114,7 @@ title = "Mudit Dixit"
   author = "Mudit Dixit"
   sitename = "The Dixit Group - CELL"
   twitter = "@dixitmuditk"
+  [module]
+  [module.imports]
+    path = "github.com/HugoBlox/hugo-blox-builder/modules/blox-bootstrap/v5"
+  
