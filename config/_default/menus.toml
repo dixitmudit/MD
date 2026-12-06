@@ -3,63 +3,40 @@
 #     desired widget in your `content/home/` folder.
 #   The weight parameter defines the order that the links will appear in.
 
+# Menu items link to homepage sections (#id) or files.
+# Removed links to inactive sections (posts, projects, gallery).
 [[main]]
-  name = "Home"
+  name = "Research"
   url = "#about"
   weight = 10
 
 [[main]]
- name = "Posts"
- url = "#posts"
- weight = 20
+  name = "Publications"
+  url = "#featured"
+  weight = 20
 
 [[main]]
-  name = "Projects"
-  url = "#projects"
+  name = "Team"
+  url = "#people"
   weight = 30
 
-#[[main]]
-#  name = "Awards"
-#  url = "#accomplishments"
-#  weight = 40
-
-
-[[main]]
-  name = "Publications"
-  url = "#publications"
-  weight = 50
 [[main]]
   name = "Covers"
   url = "#covers"
-  weight = 60
+  weight = 40
+
+[[main]]
+  name = "Awards"
+  url = "#accomplishments"
+  weight = 50
 
 [[main]]
   name = "Contact"
   url = "#contact"
-  weight = 70
+  weight = 60
 
 [[main]]
-  name = "Featured Publications"
-  url = "#featured"
-  weight = 40
- 
- #[[main]]
- # name = "Team"
- # url = "#featured"
- # weight = 80
-  
-  [[main]]
-  name = "Team"
-  url = "#people"
-  weight = 90
+  name = "CV"
+  url = "files/cv.pdf"
+  weight = 70
 
- [[main]]
-  name = "Gallery"
-  url = "#gallery"
-  weight = 100
-# Link to a PDF of your resume/CV from the menu.
-# To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.
- [[main]]
-    name = "CV"
-    url = "files/cv.pdf"
-    weight = 100

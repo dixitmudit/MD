@@ -2,3 +2,30 @@
 {{/* Instead, create a `layouts/partials/custom_js.html` file in your site and add your code to it. */}}
 
 {{/* This partial is included in `themes/academic/layouts/partials/site_js.html`. */}}
+
+{{/* CELL: show the 9 newest featured publications first, with a button to reveal the rest.
+     All cards stay in the HTML, so search engines still see every publication link. */}}
+<script>
+(function () {
+  var grid = document.querySelector('#featured .col-lg-8');
+  if (!grid) return;
+  var cards = grid.querySelectorAll('.card-simple');
+  var LIMIT = 9;
+  if (cards.length <= LIMIT) return;
+  var section = document.getElementById('featured');
+  section.classList.add('cell-collapsed');
+  var wrap = document.createElement('div');
+  wrap.className = 'cell-more';
+  var btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'btn cell-more-btn';
+  btn.textContent = 'Show all ' + cards.length + ' featured publications';
+  btn.addEventListener('click', function () {
+    var collapsed = section.classList.toggle('cell-collapsed');
+    btn.textContent = collapsed ? 'Show all ' + cards.length + ' featured publications' : 'Show fewer';
+    if (collapsed) section.scrollIntoView({ behavior: 'smooth' });
+  });
+  wrap.appendChild(btn);
+  grid.parentNode.appendChild(wrap);
+})();
+</script>
