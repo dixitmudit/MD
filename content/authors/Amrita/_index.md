@@ -23,7 +23,7 @@ bio: Amrita Gogoi , Ph.D. Computational Chemistry
 
 interests:
 - Computational Catalysis
-- Hydroden storage
+- Hydrogen storage
 education:
   
 # Social/Academic Networking
