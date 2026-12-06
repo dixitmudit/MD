@@ -1,0 +1,11 @@
+# Dixit Lab (CELL) font set: serif headings for an academic feel, clean sans body
+name = "CELL"
+
+# Google font URL (CSS API v1 format)
+google_fonts = "Source+Serif+4:600,700|Inter:400,500,600|Roboto+Mono"
+
+# Font families
+heading_font = "Source Serif 4"
+body_font = "Inter"
+nav_font = "Inter"
+mono_font = "Roboto Mono"

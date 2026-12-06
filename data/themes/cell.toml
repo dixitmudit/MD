@@ -1,0 +1,22 @@
+# Dixit Lab (CELL) colour theme
+name = "CELL"
+
+# Is theme light or dark?
+light = true
+
+# Primary: deep scientific blue
+primary = "#1d4e89"
+
+# Menu
+menu_primary = "rgba(255, 255, 255, 0.92)"
+menu_text = "#334155"
+menu_text_active = "#1d4e89"
+menu_title = "#0f172a"
+
+# Home sections
+home_section_odd = "rgb(255, 255, 255)"
+home_section_even = "rgb(246, 248, 251)"
+
+[dark]
+  link = "#8ab4f8"
+  link_hover = "#aecbfa"
