@@ -5,18 +5,58 @@ headless = true  # This file represents a page section.
 active = true  # Activate this widget? true/false
 weight = 80  # Order that this section will appear.
 
-title = "Awards"
+title = "Awards & Recognition"
 subtitle = ""
 
 # Date format
 #   Refer to https://sourcethemes.com/academic/docs/customization/#date-format
-date_format = "Jan 2006"
+date_format = "2006"
 
 # Accomplishments.
 #   Add/remove as many `[[item]]` blocks below as you like.
 #   `title`, `organization` and `date_start` are the required parameters.
 #   Leave other parameters empty if not required.
 #   Begin/end multi-line descriptions with 3 quotes `"""`.
+
+[[item]]
+  organization = "Chirantan Rasayan Sanstha (CRS), India"
+  organization_url = ""
+  title = "CRS Silver Medal"
+  url = ""
+  certificate_url = ""
+  date_start = "2026-12-01"
+  date_end = ""
+  description = ""
+
+[[item]]
+  organization = "CSIR-CLRI, India"
+  organization_url = ""
+  title = "CSIR-CLRI Award of Appreciation"
+  url = ""
+  certificate_url = ""
+  date_start = "2026-11-01"
+  date_end = ""
+  description = ""
+
+[[item]]
+  organization = "American Chemical Society (ACS)"
+  organization_url = ""
+  title = "Featured in the ACS Emerging Investigator series"
+  url = ""
+  certificate_url = ""
+  date_start = "2026-10-01"
+  date_end = ""
+  description = ""
+
+[[item]]
+  organization = "Discover Applied Sciences (Springer Nature)"
+  organization_url = ""
+  title = "Editorial Board Member"
+  url = ""
+  certificate_url = ""
+  date_start = "2026-09-01"
+  date_end = ""
+  description = "Serves on the Editorial Board of Discover Applied Sciences"
 
 [[item]]
   organization = "PBC, Israel"
