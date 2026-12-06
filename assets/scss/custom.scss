@@ -396,3 +396,41 @@ a { transition: color .15s ease; }
   color: $primary; background: #fff; border: 1px solid rgba(29, 78, 137, .3); box-shadow: $cell-shadow;
   &:hover { background: $primary; color: #fff; }
 }
+
+
+// =====================================================================
+// v3: Dixit Lab / CELL branding
+// =====================================================================
+.cell-brand { display: flex; align-items: center; gap: 22px; margin-bottom: 1.8rem; }
+.cell-brand-tile {
+  flex: none; width: 112px; height: 112px; border-radius: 22px; background: #fff; padding: 10px;
+  box-shadow: 0 18px 40px rgba(0,0,0,.35), 0 0 0 1px rgba(255,255,255,.4);
+  img { width: 100%; height: 100%; object-fit: contain; display: block; }
+}
+.cell-labname {
+  font-family: "Source Serif 4", Georgia, serif; font-weight: 700;
+  font-size: clamp(2.6rem, 5vw, 4rem); line-height: 1; letter-spacing: -0.03em; color: #fff;
+}
+.cell-expansion {
+  margin-top: .55rem; font-size: .98rem; color: #cbd5e1; letter-spacing: .01em;
+  b { color: #fff; font-weight: 700; letter-spacing: .12em; margin-right: .15rem; }
+  u { text-decoration: none; color: #5eead4; font-weight: 700; }
+}
+.cell-eyebrow { margin-bottom: 1.1rem; text-transform: none; letter-spacing: .02em; font-size: .85rem; }
+.cell-headline { font-size: clamp(1.7rem, 3vw, 2.5rem); }
+
+// Navbar logo mark next to the site title
+.navbar-brand {
+  display: inline-flex; align-items: center; gap: 10px;
+  &::before {
+    content: ""; width: 34px; height: 34px; flex: none;
+    border-radius: 8px; background: #fff url("../img/cell-mark.png") center / 88% no-repeat;
+    box-shadow: 0 0 0 1px $cell-line;
+  }
+}
+
+@media (max-width: 767px) {
+  .cell-brand { gap: 14px; }
+  .cell-brand-tile { width: 76px; height: 76px; border-radius: 16px; padding: 6px; }
+  .cell-expansion { font-size: .82rem; }
+}

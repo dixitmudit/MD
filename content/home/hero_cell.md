@@ -5,7 +5,9 @@ headless = true
 active = true
 weight = 5
 
-eyebrow = "Dixit Lab at CSIR-CLRI · Chennai, India"
+lab_name = "Dixit Lab"
+lab_expansion = "<b>CELL</b> · <u>C</u>omputational catalysis and <u>EL</u>ectrochemical energy <u>L</u>ab"
+eyebrow = "CSIR-Central Leather Research Institute · Chennai, India"
 headline = "Computational chemistry & machine learning for **energy materials**"
 lead = "We apply quantum chemistry, thermodynamics, electrochemistry and machine learning to design better battery materials and catalysts, and guide experiments with atomic-level insight."
 openings = "**Current openings:** write directly to Dr. Dixit ([muditdixit@clri.res.in](mailto:muditdixit@clri.res.in))"

@@ -8,6 +8,13 @@
 <div class="cell-hero-bg" aria-hidden="true"></div>
 <div class="row align-items-center cell-hero-row">
   <div class="col-12 col-lg-7">
+    <div class="cell-brand">
+      <div class="cell-brand-tile"><img src="{{ "img/cell-mark.png" | relURL }}" alt="CELL logo: Computational catalysis and ELectrochemical energy Lab"></div>
+      <div class="cell-brand-text">
+        {{ with $st.Params.lab_name }}<div class="cell-labname">{{ . }}</div>{{ end }}
+        {{ with $st.Params.lab_expansion }}<div class="cell-expansion">{{ . | safeHTML }}</div>{{ end }}
+      </div>
+    </div>
     {{ with $st.Params.eyebrow }}<div class="cell-eyebrow">{{ . | markdownify }}</div>{{ end }}
     {{ with $st.Params.headline }}<div class="cell-headline">{{ . | markdownify }}</div>{{ end }}
     {{ with $st.Params.lead }}<p class="cell-lead">{{ . | markdownify }}</p>{{ end }}
