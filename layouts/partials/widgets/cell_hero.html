@@ -1,0 +1,43 @@
+{{/* CELL hero: lab identity, mission, key numbers and journal covers. */}}
+{{ $st := .page }}
+{{ $pubs := where site.RegularPages "Type" "publication" }}
+{{ $n_covers := 0 }}
+{{ with site.GetPage "/home" }}{{ with .Resources.GetMatch "covers.md" }}{{ $n_covers = len (findRE "(?m)^## " .RawContent) }}{{ end }}{{ end }}
+{{ $members := where site.Pages "Params.user_groups" "intersect" (slice "Graduate Students" "Visiting Students" "Visting Students" "Principal Investigator" "Researchers") }}
+
+<div class="cell-hero-bg" aria-hidden="true"></div>
+<div class="row align-items-center cell-hero-row">
+  <div class="col-12 col-lg-7">
+    {{ with $st.Params.eyebrow }}<div class="cell-eyebrow">{{ . | markdownify }}</div>{{ end }}
+    {{ with $st.Params.headline }}<div class="cell-headline">{{ . | markdownify }}</div>{{ end }}
+    {{ with $st.Params.lead }}<p class="cell-lead">{{ . | markdownify }}</p>{{ end }}
+
+    <div class="cell-cta">
+      {{ range $st.Params.buttons }}
+      <a class="btn {{ if .primary }}cell-btn-primary{{ else }}cell-btn-ghost{{ end }}" href="{{ .url }}"{{ if hasPrefix .url "http" }} target="_blank" rel="noopener"{{ end }}>
+        {{ .label }}
+      </a>
+      {{ end }}
+    </div>
+
+    {{ with $st.Params.openings }}
+    <div class="cell-openings">
+      <span class="cell-dot" aria-hidden="true"></span><span>{{ . | markdownify }}</span>
+    </div>
+    {{ end }}
+
+    <dl class="cell-stats">
+      <div><dt>{{ len $pubs }}+</dt><dd>Publications</dd></div>
+      <div><dt>{{ $n_covers }}</dt><dd>Journal covers</dd></div>
+      <div><dt>{{ len $members }}</dt><dd>Team members</dd></div>
+    </dl>
+  </div>
+
+  <div class="col-12 col-lg-5 d-none d-lg-block">
+    <div class="cell-covers">
+      {{ range $i, $img := $st.Params.cover_images }}
+      <a href="#covers" class="cell-cover cell-cover-{{ $i }}"><img src="{{ printf "img/%s" $img | relURL }}" alt="Journal cover featuring Dixit Lab research" loading="lazy"></a>
+      {{ end }}
+    </div>
+  </div>
+</div>

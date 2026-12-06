@@ -73,8 +73,17 @@ user_groups:
 ---
 We apply Advanced Computational Chemistry and Machine Learning methods to discover materials with improved performance for energy and environmental applications. Our research guides experiments by providing atomic-level insights employing principles of Quantum Chemistry, Thermodynamics, Electrochemistry, and Catalysis.
 Specifically, we develop advanced battery materials and exploring alternative energy storage systems in energy storage. We are also interested in catalysis research, focusing on designing novel catalysts for various applications. Through our research, we aim to make a significant impact in the fields of energy, environment, and sustainability. We are excited to collaborate with others who share our passion and are committed to building a more sustainable future. Our primary research thrusts are:
-### I. – Electrochemical Energy storage (Li-/Na- ion batteries)![Electrochemical energy storage research thrust](/img/T1.png)
-
-### II. – Catalyst Design through Electronic Structure Engineering![Catalyst design research thrust](/img/T2.png)
-
-### III. – Molecular Reaction Engineering (Mechanism and Pathways)![Molecular reaction engineering research thrust](/img/T3.png) 
+<div class="cell-thrusts">
+<div class="cell-thrust">
+<img src="/img/T1.png" alt="Electrochemical energy storage research thrust">
+<h3><span>I.</span> Electrochemical Energy storage (Li-/Na- ion batteries)</h3>
+</div>
+<div class="cell-thrust">
+<img src="/img/T2.png" alt="Catalyst design research thrust">
+<h3><span>II.</span> Catalyst Design through Electronic Structure Engineering</h3>
+</div>
+<div class="cell-thrust">
+<img src="/img/T3.png" alt="Molecular reaction engineering research thrust">
+<h3><span>III.</span> Molecular Reaction Engineering (Mechanism and Pathways)</h3>
+</div>
+</div>
