@@ -11,7 +11,7 @@ authors:
 superuser: false
 
 # Role/position
-role: CSIR-JRF, CSIR-CLRI, India
+role: CSIR-SRF, CSIR-CLRI, India
 
 # Organizations/Affiliations
 organizations: 

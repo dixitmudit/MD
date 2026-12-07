@@ -3,7 +3,6 @@
 {{ $pubs := where site.RegularPages "Type" "publication" }}
 {{ $n_covers := 0 }}
 {{ with site.GetPage "/home" }}{{ with .Resources.GetMatch "covers.md" }}{{ $n_covers = len (findRE "(?m)^## " .RawContent) }}{{ end }}{{ end }}
-{{ $members := where site.Pages "Params.user_groups" "intersect" (slice "Graduate Students" "Visiting Students" "Visting Students" "Principal Investigator" "Researchers") }}
 
 <div class="cell-hero-bg" aria-hidden="true"></div>
 <div class="row align-items-center cell-hero-row">
@@ -36,7 +35,6 @@
     <dl class="cell-stats">
       <div><dt>{{ len $pubs }}+</dt><dd>Publications</dd></div>
       <div><dt>{{ $n_covers }}</dt><dd>Journal covers</dd></div>
-      <div><dt>{{ len $members }}</dt><dd>Team members</dd></div>
     </dl>
   </div>
 

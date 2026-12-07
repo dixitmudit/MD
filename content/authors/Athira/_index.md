@@ -10,7 +10,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Graduate Student, CSIR-CLRI, India
+role: Project Associate (ANRF), CSIR-CLRI, India
 
 # Organizations/Affiliations
 organizations:
@@ -18,7 +18,10 @@ organizations:
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: Athira Suresh, Graduate Student
+bio: Athira Suresh, Project Associate (ANRF)
+
+interests:
+- Computational Electrochemical Energy
 
 # Organizational groups that you belong to (for People widget)
 user_groups:

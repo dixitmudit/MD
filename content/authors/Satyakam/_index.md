@@ -10,7 +10,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Graduate Student, CSIR-CLRI, India
+role: Project Associate, CSIR-CLRI, India
 
 # Organizations/Affiliations
 organizations:
@@ -18,7 +18,10 @@ organizations:
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: Satyakam Raut, Graduate Student
+bio: Satyakam Raut, Project Associate
+
+interests:
+- AI/ML for Chemistry
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
